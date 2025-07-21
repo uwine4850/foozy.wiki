@@ -1,0 +1,4 @@
+## Welcome to the foozy wiki!
+`foozy` is a framework focused on flexibility and extensibility. Most of the framework components depend on interfaces, so they are easy to replace. For example, the `mapper` package can be omitted, as can the `form` package. Also, the framework has several built-in packages for convenience, such as the `auth` package for working with users.
+
+You can read more about the other packages in the rest of the documentation.
